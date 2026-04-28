@@ -18,5 +18,12 @@ dependencies {
 test {
     useTestNG() {
         suites "src/test/resources/TestNG.xml"
+
+    }
+}
+
+test {
+    useTestNG() {
+        suites "src/test/resources/homework18.xml"
     }
 }
